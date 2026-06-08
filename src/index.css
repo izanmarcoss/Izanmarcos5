@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Base style enhancements aligned with Sophisticated Dark */
+html, body {
+  background-color: #050505 !important;
+  color: #E2E8F0 !important;
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Class style overrides for Sophisticated Dark design token mapping */
+.dark, :root {
+  --color-slate-950: #050505; /* Deep black canvas bg */
+  --color-slate-900: #0A0A0A; /* Panels / header / sidebar */
+  --color-slate-800: #111111; /* Card surfaces / table / modals */
+  --color-slate-700: #222222; /* High-contrast subtle border */
+  --color-slate-600: #333333; /* Inputs / secondary lines */
+  
+  --color-violet-50: rgba(59, 130, 246, 0.08);
+  --color-violet-100: rgba(59, 130, 246, 0.15);
+  --color-violet-400: #60a5fa;
+  --color-violet-500: #3b82f6; /* Sophisticated Blue Accents */
+  --color-violet-600: #2563eb;
+  --color-violet-700: #1d4ed8;
+  --color-violet-800: #1e40af;
+  --color-violet-900: #1e3a8a;
+}
+
+/* Absolute fallback styles for specific surface containers */
+.bg-white, .bg-slate-50, .bg-slate-100 {
+  background-color: #111111 !important;
+}
+.bg-slate-950 {
+  background-color: #050505 !important;
+}
+.bg-slate-900 {
+  background-color: #0A0A0A !important;
+}
+.bg-slate-800 {
+  background-color: #111111 !important;
+}
+
+/* Exact border alignment under Sophisticated Dark */
+.border, .border-b, .border-t, .border-r, .border-l, 
+.border-slate-100, .border-slate-200, .border-slate-350, 
+.border-slate-705, .border-slate-700, .border-slate-800, .border-slate-850 {
+  border-color: #222222 !important;
+}
+
+/* Ensure font readability with slate tones */
+.text-slate-800, .text-slate-750, .text-slate-900, .text-slate-700 {
+  color: #E2E8F0 !important;
+}
+.text-slate-500, .text-slate-450 {
+  color: #94A3B8 !important;
+}
+.text-slate-400 {
+  color: #64748B !important;
+}
+
+/* Map violet styling globally to the blue accents */
+.text-violet-500, .text-violet-650, .text-violet-600 {
+  color: #3b82f6 !important;
+}
+.text-violet-400 {
+  color: #60a5fa !important;
+}
+.bg-violet-500, .bg-violet-600 {
+  background-color: #3b82f6 !important;
+}
+.bg-violet-600:hover, .bg-violet-500:hover {
+  background-color: #2563eb !important;
+}
+.hover\:bg-violet-100:hover, .dark .hover\:bg-violet-900\/5s:hover {
+  background-color: rgba(59, 130, 246, 0.15) !important;
+}
+
+/* Custom premium modern scrollbars in theme colors */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #222222;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #333333;
+}
+
+/* Checkbox visual enhancements */
+.const-checkbox {
+  transition: all 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+label:hover .const-checkbox {
+  border-color: #3b82f6;
+}
+

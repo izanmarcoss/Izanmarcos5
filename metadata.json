@@ -1,0 +1,6 @@
+{
+  "name": "Google Sheets Dashboard",
+  "description": "Visualizador moderno y panel de análisis interactivo para examinar hojas de cálculo de Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
